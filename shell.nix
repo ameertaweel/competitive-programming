@@ -28,6 +28,10 @@
       # Zig
       pkgs.zig
 
+      # Haskell
+      pkgs.ghc
+      pkgs.ormolu
+
       # LaTeX Documents
       # tex-env
       # pkgs.python3Packages.pygments # For the minted package
