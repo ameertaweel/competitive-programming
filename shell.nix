@@ -32,6 +32,8 @@
       pkgs.ghc
       pkgs.ormolu
 
+      pkgs.z3
+
       # LaTeX Documents
       # tex-env
       # pkgs.python3Packages.pygments # For the minted package
