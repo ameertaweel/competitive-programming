@@ -7,8 +7,6 @@ import qualified Data.Text as T
 
 import Text.Read (readMaybe)
 
-newtype InstructionMap = InstructionMap { unwrap :: (M.Map String (InstructionMap -> (Int, Int))) }
-
 main :: IO ()
 main = do
   input <- readFile "./input.txt"
